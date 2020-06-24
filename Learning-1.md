@@ -1,11 +1,7 @@
 
-<img src="https://i.imgur.com/AeO3Vdf.jpg" 
-  width="250"
-  display= "block"
-  margin-left= "auto"
-  margin-right= "auto">
-
+<img src="https://i.imgur.com/AeO3Vdf.jpg" width="250">
 <hr>
+
 ## Learning
 
 ```dart
