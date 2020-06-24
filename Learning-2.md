@@ -1,5 +1,5 @@
-<img src="https://imgur.com/RYvZF9m">
-```
+<img src="https://imgur.com/RYvZF9m"/>
+```dart
 // Code
 
 class MyApp extends StatelessWidget {
