@@ -1,5 +1,11 @@
-![Hello World App](https://i.imgur.com/AeO3Vdf.jpg)
 
+<img src="https://i.imgur.com/AeO3Vdf.jpg" 
+  width="250"
+  display= "block"
+  margin-left= "auto"
+  margin-right= "auto">
+
+<hr>
 ## Learning
 
 ```dart
