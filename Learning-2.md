@@ -1,4 +1,5 @@
-<img src="https://imgur.com/RYvZF9m.jpg"/>
+<img src="https://imgur.com/RYvZF9m.jpg" width="250">
+<hr>
 
 ## Learning
 ```dart
